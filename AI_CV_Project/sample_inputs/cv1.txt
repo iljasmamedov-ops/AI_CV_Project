@@ -1,0 +1,1 @@
+Esmu Python programmētājs ar pieredzi datu analīzē un automatizācijā.

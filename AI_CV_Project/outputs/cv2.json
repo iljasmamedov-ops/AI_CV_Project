@@ -1,0 +1,15 @@
+{
+  "match_score": 48,
+  "summary": "Kandidāts daļēji atbilst JD prasībām.",
+  "strengths": [
+    "Python"
+  ],
+  "missing_requirements": [
+    "AI",
+    "datu",
+    "analīze",
+    "OpenAI",
+    "machine learning"
+  ],
+  "verdict": "possible match"
+}

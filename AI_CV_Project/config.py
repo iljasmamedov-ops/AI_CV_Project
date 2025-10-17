@@ -1,0 +1,3 @@
+API_KEY = "AIzaSyBdb3pUNRca-uQ59VZfHyE1AE30hMq-1ZU"
+MODEL_NAME = "gemini-1.5-flash"
+TEMPERATURE = 0.3

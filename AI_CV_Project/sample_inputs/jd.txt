@@ -1,0 +1,2 @@
+Meklējam Python izstrādātāju ar pieredzi mākslīgajā intelektā un datu analīzē.
+Nepieciešamas zināšanas Python, Pandas un OpenAI API.
